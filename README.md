@@ -18,7 +18,7 @@ The assessment covers 89 conservancies and conservancy areas across six modellin
 
 ## Scenarios
 
-Results, where applicable, cover baseline conditions, business as usual (BAU) and ecosystem-based adaptation (EbA) interventions for the near term (2030) and mid-century (2050).
+Results cover baseline conditions, business as usual (BAU) and ecosystem-based adaptation (EbA) interventions for the near term (2030) and mid-century (2050).
 
-Results are intended for comparative assessment. Refer to Annex 7b for the methodology, assumptions and limitations.
+
 
