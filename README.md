@@ -1,6 +1,6 @@
 # CREE BN – Namibia Ecological Assessment
 
-This repository contains supplementary modelling results, maps and data tables supporting the *Ecological Assessment of Community Conservancies: Carrying Capacity, Climate Impacts and EbA Interventions, Namibia* (Annex 7b of the CREE BN Funding Proposal).
+This repository contains modelling results, maps and data tables supporting the *Ecological Assessment of Community Conservancies: Carrying Capacity, Climate Impacts and EbA Interventions, Namibia* (Annex 7b of the CREE BN Funding Proposal).
 
 The assessment covers 89 conservancies and conservancy areas across six modelling clusters under the SSP2-4.5 climate scenario.
 
@@ -20,8 +20,5 @@ The assessment covers 89 conservancies and conservancy areas across six modellin
 
 Results, where applicable, cover baseline conditions, business as usual (BAU) and ecosystem-based adaptation (EbA) interventions for the near term (2030) and mid-century (2050).
 
-Results are intended for comparative assessment rather than deterministic forecasts. Refer to Annex 7b for the methodology, assumptions and limitations.
+Results are intended for comparative assessment. Refer to Annex 7b for the methodology, assumptions and limitations.
 
-**Prepared by:** Falayi NbS Consulting  
-**Project:** Climate Resilient Enduring Earth in Bolivia and Namibia (CREE BN)  
-**Year:** 2026
